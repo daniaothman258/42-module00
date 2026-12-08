@@ -1,0 +1,22 @@
+MESSAGE 1
+Tool used: Gemini
+Original prompt: write me an email for my boss
+Result: The AI gave a generic, vague email template asking for a general update without mentioning my company, role, or upcoming relocation.
+Improved prompt: I am a project manager at Lumio (a 40-person lighting company) moving with the headquarters from Light City (Ursa Minor Beta) to Magrathea in 5 weeks, while launching the AUBE lamp range for Bazar Betelgeuse (35 shops) in 6 weeks. Write a clear, professional email to my manager Marek asking for the exact moving date and time, what each team member must prepare before the move, and what relocation expenses are covered.
+Result: The AI generated a focused, realistic email to Marek covering the exact move schedule, preparation tasks, and covered expenses alongside the AUBE launch timeline.
+What made the difference: Adding my exact role, company context, tight relocation timeline, and specific questions turned a generic template into an actionable message.
+
+MESSAGE 2
+Tool used: Gemini
+Original prompt: dinner idea
+Result: The AI suggested random dinner recipes with no regard for cooking time, household size, child-friendliness, or my current moving situation.
+Improved prompt: Suggest a dinner idea for a household of 4 (including my partner and two children aged 9 and 6) that takes at most 30 minutes to prepare while packing moving boxes ahead of our relocation to Magrathea in 5 weeks. Keep it kid-friendly and present the recipe in a short, easy-to-follow format.
+Result: The AI proposed a quick, kid-friendly meal ready in under 30 minutes with simple steps suitable for a busy packing evening.
+What made the difference: Specifying household members, children's ages, a 30-minute limit, and the moving context produced a practical meal rather than random ideas.
+
+MESSAGE 3
+Tool used: Gemini
+Result: The AI explained pensions using technical financial terms and broad policy concepts that would confuse a child.
+Improved prompt: Explain pensions in simple, warm, everyday language suitable for my 9-year-old child, who is asking why their grandmother no longer goes to work every day. Keep it short and easy to understand.
+Result: The AI gave a clear, gentle explanation comparing a pension to savings set aside during working years so grandparents can rest and enjoy their time without needing a daily job.
+What made the difference: Defining the target listener (a 9-year-old child), the real question about grandmother retiring, and a simple tone made the explanation clear and age-appropriate.
