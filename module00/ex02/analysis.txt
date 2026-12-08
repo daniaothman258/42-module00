@@ -1,0 +1,61 @@
+LEASE AND HOUSING CODE ANALYSIS (NO PERSONAL OR SENSITIVE DATA)
+
+1. PROPERTY AND CONTRACT OVERVIEW
+- Property type: Unfurnished flat (4 main rooms, 78 m2) with one cellar, used as a main residence.
+- Contract start date and term: 1 September 7412; 3-year term, renewable by tacit agreement.
+- Rent and deposit: €1,890.00 monthly rent excluding charges + €160.00 service charges (€2,050.00 total/month), payable on the 5th of each month; security deposit of €1,890.00.
+- Mandatory rules: Housing Code (Book II, Title I) provisions are mandatory and override unfavorable contract terms.
+
+2. NOTICE PERIOD AND 5-WEEK RELOCATION TO MAGRATHEA
+- Standard tenant notice: 3 months (Article L-212 / Article 6.1).
+- Reduced 1-month notice (Article L-213): Applies when relocated by employer (2°) or when the home is in a high-demand area (1° — Light City is listed in the appendix).
+- Requirement for reduced notice: Must state the ground in the notice letter and include proof when sending; otherwise the 3-month period applies.
+- Practical impact for a 5-week move: Claiming the 1-month reduced notice with proof allows ending the tenancy within roughly a month rather than paying for a full 3-month notice period, subject to actual receipt date.
+- Start of notice & rent due: Notice period starts on the day the landlord receives the notice (Article L-214). Rent and charges are owed for the notice period unless a new tenant moves in earlier with the landlord's agreement (Article L-215).
+- Delivery methods: Recorded delivery with acknowledgement of receipt, bailiff's notice, or hand delivery against a signed receipt (Article L-214).
+
+3. UNLAWFUL / DEEMED UNWRITTEN CLAUSES (ARTICLE L-220)
+- Article 4.1 (Mandatory direct debit): Deemed unwritten under Article L-220(a).
+- Article 4.2 (10% weekly late penalty): Deemed unwritten under Article L-220(b).
+- Article 7.3 (Exclusive insurer required): Deemed unwritten under Article L-220(d).
+- Article 7.5 (Total ban on pets): Deemed unwritten under Article L-220(c), except for dangerous species (such as the Ravenous Bugblatter Beast of Traal).
+- Effect: Deemed-unwritten clauses have no legal effect while the rest of the agreement remains valid.
+
+4. OTHER CONTRACTUAL OBLIGATIONS AND MOVE-OUT NOTES
+- Works/alterations (Article L-218): Alterations require written consent; minor improvements (such as painting or putting up shelves) do not constitute alterations.
+- Inventory of fixtures: Drawn up jointly upon move-in and move-out.
+```[cite: 5, 6, 7]
+
+---
+
+### 2. محتوى `module00/ex02/notice_letter.txt`
+
+```text
+Subject: Notice of Termination of Tenancy Agreement (Reduced One-Month Notice)
+
+Date: [Date of sending]
+
+To:
+VOGSPHERE LETTINGS
+Attention: Mr Plurg Jeltzbaum, Deputy Assistant Director of Forms
+Office 4812-B, Administrative Tower no. 9, Vogsphere
+
+From:
+[Tenant Name]
+[Current Rental Address]
+
+Reference: Tenancy Agreement (File no. VG-27-004812)
+
+Dear Mr Jeltzbaum,
+
+Please accept this letter as formal notice of termination of the tenancy agreement for the property located at [Current Rental Address], in accordance with the Housing Code of the Galactic Union and the tenancy agreement.
+
+I am giving a reduced notice period of one (1) month pursuant to Article L-213 of the Housing Code, on the grounds of employer relocation to Magrathea (and/or high-demand rental area status). Supporting proof is enclosed with this notice. In accordance with Article L-214, the notice period begins upon your receipt of this letter, and rent and charges will be settled through the end of the applicable notice period in accordance with Article L-215.
+
+Please confirm receipt of this notice and let me know convenient dates to carry out the joint move-out inventory of fixtures and settle any applicable deposit matters.
+
+Sincerely,
+
+[Tenant Name]
+```[cite: 5, 6, 7]
+
