@@ -26,12 +26,7 @@ Sincerely,
 Dania Othman
 ```[cite: 5, 6, 7]
 
----
 
-### خطوات سريعة بعد ما تحطي النص جوا `notice_letter.txt`
-* اضغطي **`Ctrl + S`** في VS Code حتى يُحفظ الملف (لاحظي في الصورة إن الحروف `U` اختفت من جنب الملفات، يعني الملفات صارت متتبّعة من Git، وبس بدها حفظ بعد التعديل).
-* افتحي التيرمينال وارفعي التعديلات على GitHub:
-  ```powershell
-  git add .
+ git add .
   git commit -m "Add notice_letter.txt content"
   git push
