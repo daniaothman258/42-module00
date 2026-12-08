@@ -1,0 +1,37 @@
+Subject: Notice of Termination of Tenancy Agreement (Reduced One-Month Notice)
+
+Date: 08/12/7412
+
+To:
+VOGSPHERE LETTINGS
+Attention: Mr Plurg Jeltzbaum, Deputy Assistant Director of Forms
+Office 4812-B, Administrative Tower no. 9, Vogsphere
+
+From:
+Dania Othman
+27 Towel Avenue, 3rd floor, left door, Light City, Ursa Minor Beta
+
+Reference: Tenancy Agreement (File no. VG-27-004812)
+
+Dear Mr Jeltzbaum,
+
+Please accept this letter as formal notice of termination of the tenancy agreement for the property located at 27 Towel Avenue, 3rd floor, left door, Light City, Ursa Minor Beta, in accordance with the Housing Code of the Galactic Union and the tenancy agreement.
+
+I am giving a reduced notice period of one (1) month pursuant to Article L-213 of the Housing Code, on the grounds of employer relocation to Magrathea (2°) and/or high-demand rental area status for Light City (1°). Supporting proof of relocation is enclosed with this notice. In accordance with Article L-214, the notice period begins upon your receipt of this letter, and rent and charges will be settled through the end of the applicable notice period in accordance with Article L-215.
+
+Please confirm receipt of this notice and let me know convenient dates to carry out the joint move-out inventory of fixtures and settle any applicable deposit matters.
+
+Sincerely,
+
+Dania Othman
+```[cite: 5, 6, 7]
+
+---
+
+### خطوات سريعة بعد ما تحطي النص جوا `notice_letter.txt`
+* اضغطي **`Ctrl + S`** في VS Code حتى يُحفظ الملف (لاحظي في الصورة إن الحروف `U` اختفت من جنب الملفات، يعني الملفات صارت متتبّعة من Git، وبس بدها حفظ بعد التعديل).
+* افتحي التيرمينال وارفعي التعديلات على GitHub:
+  ```powershell
+  git add .
+  git commit -m "Add notice_letter.txt content"
+  git push
